@@ -71,7 +71,8 @@ Lectures are intentionally **not numbered**: there is no mandatory order, and ea
 
 ### 🧩 End-to-End System Design
 
-- [📖 End-2-End Architecture Design](Lectures/end-to-end-system-design/end2end-architecture-design/end2end_architecture_design.md)
+- [📖 End-2-End Architecture Design - Base (MQTT, HTTP)](Lectures/end-to-end-system-design/end2end-architecture-design/end2end_architecture_design_base.md)
+- [📖 End-2-End Architecture Design - Advanced (MQTT, HTTP, CoAP, SenML)](Lectures/end-to-end-system-design/end2end-architecture-design/end2end_architecture_design_advanced.md)
 
 ## 🤝 Contributing & Improving the Repository
 
