@@ -1,5 +1,5 @@
 <!-- omit in toc -->
-# End-2-End Architecture Design
+# End-2-End Architecture Design (MQTT, HTTP)
 
 <!-- omit in toc -->
 ## Lecture Information
